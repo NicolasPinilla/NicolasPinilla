@@ -38,11 +38,11 @@ Ingeniero de Sistemas. Trabajo en preventa K12 en **Electroequipos Colombia**: l
 - Consultoría técnica en robótica y STEAM
 - Levantamiento de necesidades y presentaciones técnicas
 
-**Robótica Colombia SAS** — Asesor Técnico
-- Implementación de soluciones de robótica educativa
-
 **Grupo Tknova SAS** — Asesor Técnico
 - Soporte técnico y capacitación
+
+**Robótica Colombia SAS** — Asesor Técnico
+- Implementación de soluciones de robótica educativa
 
 </details>
 
