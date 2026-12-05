@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120">
+  <defs>
+    <style>
+      .disp { font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', 'Bebas Neue', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+    </style>
+  </defs>
+  <rect width="1000" height="120" fill="#0A0F1E"/>
+  <text x="24" y="34" class="mono" font-size="13" letter-spacing="2" fill="#00E5FF">[ 02 ]</text>
+  <text x="976" y="34" class="mono" font-size="11" letter-spacing="2" fill="#4A5570" text-anchor="end">DATA_SKILLS · SEC 02/07</text>
+  <text x="22" y="104" class="disp" font-size="72" fill="#F2F4F8">COMPETENCIAS</text>
+  <path d="M760.5 88V102M768.5 94V102M776.5 94V102M784.5 94V102M792.5 94V102M800.5 88V102M808.5 94V102M816.5 94V102M824.5 94V102M832.5 94V102M840.5 88V102M848.5 94V102M856.5 94V102M864.5 94V102M872.5 94V102M880.5 88V102M888.5 94V102M896.5 94V102M904.5 94V102M912.5 94V102M920.5 88V102M928.5 94V102M936.5 94V102M944.5 94V102M952.5 94V102M960.5 88V102M968.5 94V102M976.5 94V102" stroke="#2A3550"/>
+  <path d="M0 118.5H1000" stroke="#1A2440"/>
+  <rect x="0" y="116" width="120" height="4" fill="#00E5FF"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#0A0F1E" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cut"><path d="M0 0H940L1000 60V280H60L0 220Z"/></clipPath>
+    <style>
+      .disp { font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', 'Bebas Neue', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+      .cur { animation: b 1s steps(1) infinite; }
+      @keyframes b { 50% { opacity: 0; } }
+    </style>
+  </defs>
+  <g clip-path="url(#cut)">
+    <rect width="1000" height="280" fill="#F2F4F8"/>
+    <rect width="1000" height="280" fill="url(#grid)"/>
+  </g>
+
+  <text x="40" y="44" class="mono" font-size="12" letter-spacing="2" fill="#0A0F1E">[ 07 ] CONTACTO</text>
+  <text x="900" y="44" class="mono" font-size="12" letter-spacing="2" fill="#0A0F1E" text-anchor="end">CANAL ABIERTO</text>
+
+  <text x="36" y="178" class="disp" font-size="116" fill="#0A0F1E" textLength="600" lengthAdjust="spacingAndGlyphs">¿HABLAMOS?</text>
+
+  <rect x="680" y="112" width="270" height="52" fill="none" stroke="#0A0F1E" stroke-width="2"/>
+  <text x="704" y="144" class="mono" font-size="15" font-weight="700" letter-spacing="1" fill="#0A0F1E">[ &gt; ESCRÍBEME</text>
+  <rect class="cur" x="852" y="130" width="9" height="18" fill="#00A8BF"/>
+  <text x="928" y="144" class="mono" font-size="15" font-weight="700" fill="#0A0F1E" text-anchor="end">]</text>
+
+  <path d="M40 210H960" stroke="#0A0F1E" stroke-opacity=".3"/>
+  <text x="40" y="242" class="mono" font-size="13" fill="#0A0F1E">Tecnología educativa · robótica · STEAM · consultoría K12</text>
+  <text x="960" y="242" class="mono" font-size="11" letter-spacing="2" fill="#0A0F1E" text-anchor="end">V2.0.0</text>
+</svg>

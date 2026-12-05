@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+  <defs>
+    <style>
+      .disp { font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', 'Bebas Neue', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+      .ico { fill: none; stroke: #8A94A8; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect width="1000" height="300" fill="#0A0F1E"/>
+  <rect x=".5" y=".5" width="999" height="299" fill="none" stroke="#1A2440"/>
+  <path d="M250 0V300M500 0V300M750 0V300" stroke="#1A2440"/>
+
+  <g class="mono" font-size="12" letter-spacing="2" fill="#00E5FF">
+    <text x="24" y="38">A.01</text><text x="274" y="38">A.02</text><text x="524" y="38">A.03</text><text x="774" y="38">A.04</text>
+  </g>
+
+  <g class="ico" transform="translate(24 58)">
+    <rect x="2" y="2" width="28" height="18"/><path d="M16 20V28M10 30H22M7 15L12 10L17 13L25 6"/>
+  </g>
+  <g class="ico" transform="translate(274 58)">
+    <rect x="6" y="9" width="20" height="16" rx="2"/><circle cx="12" cy="17" r="2"/><circle cx="20" cy="17" r="2"/><path d="M16 3V9M2 14V20M30 14V20"/>
+  </g>
+  <g class="ico" transform="translate(524 58)">
+    <path d="M10 8L3 16L10 24M22 8L29 16L22 24M18 5L14 27"/>
+  </g>
+  <g class="ico" transform="translate(774 58)">
+    <path d="M4 28L11 21M11 21L21 5L29 13L13 23Z"/><circle cx="20" cy="13" r="2"/>
+  </g>
+
+  <g class="disp" font-size="28" fill="#F2F4F8">
+    <text x="24" y="138">PREVENTA K12</text><text x="274" y="138">ROBÓTICA</text><text x="524" y="138">DESARROLLO</text><text x="774" y="138">DISEÑO</text>
+  </g>
+
+  <g class="mono" font-size="12" fill="#8A94A8">
+    <text x="24" y="182">— Análisis de necesidades</text>
+    <text x="24" y="208">— Soluciones educativas</text>
+    <text x="24" y="234">— Presentaciones técnicas</text>
+    <text x="24" y="260">— Acompañamiento a colegios</text>
+
+    <text x="274" y="182">— Arduino</text>
+    <text x="274" y="208">— Raspberry Pi</text>
+    <text x="274" y="234">— Proyectos STEAM</text>
+    <text x="274" y="260">— Formación docente LEGO</text>
+
+    <text x="524" y="182">— Next.js · React</text>
+    <text x="524" y="208">— TypeScript · Python</text>
+    <text x="524" y="234">— Supabase · PostgreSQL</text>
+    <text x="524" y="260">— Scripting y automatización</text>
+
+    <text x="774" y="182">— UX/UI</text>
+    <text x="774" y="208">— Adobe Creative Suite</text>
+    <text x="774" y="234">— Diseño de interfaces</text>
+    <text x="774" y="260">— Prototipado</text>
+  </g>
+</svg>

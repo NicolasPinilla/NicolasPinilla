@@ -29,26 +29,29 @@
       @keyframes a_kend { 0%, 62.727% { opacity: 0; } 62.733%, 98% { opacity: 1; } 100% { opacity: 0; } } .kend { animation: a_kend 16.10s step-end -10.60s infinite; }
     </style>
   </defs>
-  <rect width="1000" height="512" rx="14" fill="#0A0F1E"/>
-  <rect width="1000" height="44" rx="14" fill="#111A33"/>
-  <rect y="30" width="1000" height="14" fill="#111A33"/>
-  <circle cx="26" cy="22" r="7" fill="#FF5F56"/><circle cx="50" cy="22" r="7" fill="#FFBD2E"/><circle class="live" cx="74" cy="22" r="7" fill="#27C93F"/>
-  <text x="500" y="28" text-anchor="middle" fill="#6F86A6" style="font-size:14px">nicolas@nicolas-os: ~/perfil</text>
+  <rect width="1000" height="512" fill="#0A0F1E"/>
+  <rect width="1000" height="44" fill="#111A33"/>
+  <path d="M0 44.5H1000" stroke="#1A2440"/>
+  <text x="24" y="28" fill="#8A94A8" style="font-size:12px;letter-spacing:2px">[ TERMINAL ]</text>
+  <text x="500" y="28" text-anchor="middle" fill="#8A94A8" style="font-size:13px">nicolas@nicolas-os: ~/perfil</text>
+  <circle class="live" cx="900" cy="23" r="4" fill="#00E5FF"/>
+  <text x="976" y="28" text-anchor="end" fill="#8A94A8" style="font-size:12px;letter-spacing:2px">LIVE</text>
   <g xml:space="preserve">
-    <g class="k0"><text x="36" y="92" fill="#7CFFB2">$</text><text x="60" y="92" fill="#FFFFFF">whoami</text><rect class="r0 cover" x="58" y="70" width="75" height="30" fill="#0A0F1E"/></g>
-    <text class="k1" x="36" y="124" fill="#9FB3C8"><tspan fill="#FFFFFF">nicolas_pinilla</tspan> · Ingeniero de Sistemas · <tspan fill="#FFD60A">Colombia</tspan></text>
-    <g class="k2"><text x="36" y="156" fill="#7CFFB2">$</text><text x="60" y="156" fill="#FFFFFF">cat rol_actual.txt</text><rect class="r2 cover" x="58" y="134" width="198" height="30" fill="#0A0F1E"/></g>
-    <text class="k3" x="36" y="188" fill="#9FB3C8">Especialista Preventa K12 <tspan fill="#FF2E88">@</tspan> <tspan fill="#FFFFFF">Electroequipos Colombia</tspan></text>
-    <g class="k4"><text x="36" y="220" fill="#7CFFB2">$</text><text x="60" y="220" fill="#FFFFFF">cat certificaciones.txt</text><rect class="r4 cover" x="58" y="198" width="249" height="30" fill="#0A0F1E"/></g>
-    <text class="k5" x="36" y="252" fill="#9FB3C8"><tspan fill="#FFD60A">LEGO Education Teacher Trainer</tspan></text>
-    <g class="k6"><text x="36" y="284" fill="#7CFFB2">$</text><text x="60" y="284" fill="#FFFFFF">ls ./experiencia</text><rect class="r6 cover" x="58" y="262" width="177" height="30" fill="#0A0F1E"/></g>
-    <text class="k7" x="36" y="316" fill="#9FB3C8"><tspan fill="#00E5FF">electroequipos_colombia/</tspan>   <tspan fill="#00E5FF">robotica_colombia_sas/</tspan>   <tspan fill="#00E5FF">grupo_tknova_sas/</tspan></text>
-    <g class="k8"><text x="36" y="348" fill="#7CFFB2">$</text><text x="60" y="348" fill="#FFFFFF">./mision --run</text><rect class="r8 cover" x="58" y="326" width="157" height="30" fill="#0A0F1E"/></g>
-    <text class="k9" x="36" y="380" fill="#9FB3C8">&gt;&gt; Transformar la educación a través de la tecnología ........ <tspan fill="#7CFFB2">[ OK ]</tspan></text>
-    <g class="k10"><text x="36" y="412" fill="#7CFFB2">$</text><text x="60" y="412" fill="#FFFFFF">cat pasiones.json</text><rect class="r10 cover" x="58" y="390" width="187" height="30" fill="#0A0F1E"/></g>
-    <text class="k11" x="36" y="444" fill="#9FB3C8">[<tspan fill="#FFD60A">"Robótica"</tspan>, <tspan fill="#FFD60A">"Educación"</tspan>, <tspan fill="#FFD60A">"Innovación"</tspan>, <tspan fill="#FFD60A">"Videojuegos"</tspan>]</text>
-    <g class="kend"><text x="36" y="476" fill="#7CFFB2">$</text><rect class="cur" x="60" y="459" width="11" height="21" fill="#00E5FF"/></g>
+    <g class="k0"><text x="36" y="92" fill="#00E5FF">$</text><text x="60" y="92" fill="#F2F4F8">whoami</text><rect class="r0 cover" x="58" y="70" width="75" height="30" fill="#0A0F1E"/></g>
+    <text class="k1" x="36" y="124" fill="#8A94A8"><tspan fill="#F2F4F8">nicolas_pinilla</tspan> · Ingeniero de Sistemas · <tspan fill="#F2F4F8">Colombia</tspan></text>
+    <g class="k2"><text x="36" y="156" fill="#00E5FF">$</text><text x="60" y="156" fill="#F2F4F8">cat rol_actual.txt</text><rect class="r2 cover" x="58" y="134" width="198" height="30" fill="#0A0F1E"/></g>
+    <text class="k3" x="36" y="188" fill="#8A94A8">Especialista Preventa K12 <tspan fill="#8A94A8">@</tspan> <tspan fill="#F2F4F8">Electroequipos Colombia</tspan></text>
+    <g class="k4"><text x="36" y="220" fill="#00E5FF">$</text><text x="60" y="220" fill="#F2F4F8">cat certificaciones.txt</text><rect class="r4 cover" x="58" y="198" width="249" height="30" fill="#0A0F1E"/></g>
+    <text class="k5" x="36" y="252" fill="#8A94A8"><tspan fill="#F2F4F8">LEGO Education Teacher Trainer</tspan></text>
+    <g class="k6"><text x="36" y="284" fill="#00E5FF">$</text><text x="60" y="284" fill="#F2F4F8">ls ./experiencia</text><rect class="r6 cover" x="58" y="262" width="177" height="30" fill="#0A0F1E"/></g>
+    <text class="k7" x="36" y="316" fill="#8A94A8"><tspan fill="#F2F4F8">electroequipos_colombia/</tspan>   <tspan fill="#F2F4F8">robotica_colombia_sas/</tspan>   <tspan fill="#F2F4F8">grupo_tknova_sas/</tspan></text>
+    <g class="k8"><text x="36" y="348" fill="#00E5FF">$</text><text x="60" y="348" fill="#F2F4F8">./mision --run</text><rect class="r8 cover" x="58" y="326" width="157" height="30" fill="#0A0F1E"/></g>
+    <text class="k9" x="36" y="380" fill="#8A94A8">&gt;&gt; Transformar la educación a través de la tecnología ........ <tspan fill="#F2F4F8">[ OK ]</tspan></text>
+    <g class="k10"><text x="36" y="412" fill="#00E5FF">$</text><text x="60" y="412" fill="#F2F4F8">cat pasiones.json</text><rect class="r10 cover" x="58" y="390" width="187" height="30" fill="#0A0F1E"/></g>
+    <text class="k11" x="36" y="444" fill="#8A94A8">[<tspan fill="#F2F4F8">"Robótica"</tspan>, <tspan fill="#F2F4F8">"Educación"</tspan>, <tspan fill="#F2F4F8">"Innovación"</tspan>, <tspan fill="#F2F4F8">"Videojuegos"</tspan>]</text>
+    <g class="kend"><text x="36" y="476" fill="#00E5FF">$</text><rect class="cur" x="60" y="459" width="11" height="21" fill="#00E5FF"/></g>
   </g>
-  <rect width="1000" height="512" rx="14" fill="url(#scan)" opacity="0.45"/>
-  <rect x="1.5" y="1.5" width="997" height="509" rx="13" fill="none" stroke="#1F3A66" stroke-width="3"/>
+  <rect width="1000" height="512" fill="url(#scan)" opacity="0.45"/>
+  <rect x=".5" y=".5" width="999" height="511" fill="none" stroke="#1A2440"/>
+  <g fill="none" stroke="#4A5570" stroke-width="2"><path d="M1 19V1H19"/><path d="M981 1H999V19"/><path d="M999 493V511H981"/><path d="M19 511H1V493"/></g>
 </svg>
